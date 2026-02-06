@@ -1,0 +1,133 @@
+:root {
+  --primary: #1b5e20;
+  --secondary: #2e7d32;
+  --accent: #c8e6c9;
+  --gold: #fbc02d;
+  --dark: #1c1c1c;
+  --light: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background-color: #f4f6f5;
+  color: #333;
+  line-height: 1.7;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.55)
+    ),
+    url("https://images.unsplash.com/photo-1500595046743-cd271d694d30");
+  background-size: cover;
+  background-position: center;
+  color: var(--light);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.6rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.1rem;
+  opacity: 0.95;
+}
+
+/* NAVIGATION */
+nav {
+  margin-top: 20px;
+}
+
+nav a {
+  color: var(--light);
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+/* CONTENT */
+.content {
+  max-width: 1100px;
+  margin: 50px auto;
+  background: var(--light);
+  padding: 50px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.content h2 {
+  color: var(--primary);
+  margin-bottom: 20px;
+  font-size: 1.9rem;
+}
+
+.content p {
+  margin-bottom: 18px;
+  font-size: 1.05rem;
+}
+
+/* IMAGES */
+.content img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 25px 0;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* PRICING LIST */
+ul {
+  margin-top: 20px;
+  padding-left: 25px;
+}
+
+li {
+  margin-bottom: 15px;
+  font-size: 1.05rem;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  background: var(--dark);
+  color: var(--light);
+  text-align: center;
+  padding: 30px 15px;
+  margin-top: 80px;
+  font-size: 0.95rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  .content {
+    padding: 30px 25px;
+    margin: 30px 15px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 8px;
+  }
+}
